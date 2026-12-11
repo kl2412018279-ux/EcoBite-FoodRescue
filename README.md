@@ -2,8 +2,6 @@
 
 EcoBite is a native Android app (Kotlin) that connects **food donors** (cafés, bakeries, grocers, warungs) with **recipients** (individuals and charities) and **volunteer collectors** in the Klang Valley. It covers the full journey of surplus food: listing, reservation, pickup and tracking.
 
-Built for SWC3403/SWC3713 Mobile Application Development, Session 0826.
-
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android%207.0%2B-3DDC84?logo=android&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![Material 3](https://img.shields.io/badge/Material%20Design%203-757575?logo=materialdesign&logoColor=white)
 
 ## Screenshots
@@ -16,21 +14,13 @@ Built for SWC3403/SWC3713 Mobile Application Development, Session 0826.
 
 Malaysians throw away thousands of tonnes of edible food every day, much of it surplus from cafés, bakeries and grocers that is still safe at closing time. Small donors have no simple way to announce a few leftover bags, and people who need food have no reliable way to see what is available nearby. EcoBite gives all three groups one app.
 
-## Team
+## Testing
 
-A group project by three students. My part is marked.
-
-| Member | Responsibilities |
-|---|---|
-| **Sairul Ali bin Saiful** (me) | Requirements and problem analysis; database design (ERD, SQLite helper, transactions); Rescue Ops and History screens; unit testing |
-| Luqman Hakeem Syah bin Mohamad Nazrin | Interface design (wireframes, final screens, illustrations); Explore screen, search/filter and reservation dialog; accessibility |
-| Muhammad Fauzan bin Dwi Indratno | List Surplus screen, photo storage and validation; functional testing; user manual and report |
-
-**Testing:** 20 JUnit unit tests (all passing) and 10 functional test cases on the Android emulator (all passing).
+20 JUnit unit tests (all passing) and 10 functional test cases on the Android emulator (all passing).
 
 ## Features
 
-| # | Required feature | Where | What it does |
+| # | Feature | Where | What it does |
 |---|---|---|---|
 | 1 | Surplus-food listing | **List Surplus** tab (Donor) | Donor lists food with an optional photo, price (or free), quantity and a pickup window |
 | 2 | Search / filter | **Explore** tab (Recipient) | Keyword search (title, donor, description), category chips, collection-area filter |
@@ -40,7 +30,7 @@ A group project by three students. My part is marked.
 | 6 | Donation / collection history | **History** tab | *Collections*: reservations filtered by status; tap one to see its tracking timeline. *Donations*: each listing with bags collected and pending. Impact totals at the top |
 
 Other details:
-- **Role switcher** in the top bar to jump between Recipient, Donor and Volunteer during a demo.
+- **Role switcher** in the top bar to switch between Recipient, Donor and Volunteer views on one device.
 - **Validation** with field-level error messages for phone format, prices, quantity and time windows, plus a scroll to the first error.
 - **Accessibility**: content descriptions on meaningful images, screen-reader summaries on cards, decorative icons hidden from screen readers, and 48dp touch targets on small controls.
 - **Graphics**: a food illustration for each category (vector, crisp at any size), or the donor's own photo.
@@ -51,7 +41,7 @@ Other details:
 2. Run the `app` configuration on an emulator or a phone (Android 7.0 / API 24 or later).
 3. The database is created with sample data on first launch: 6 listings and 6 reservations covering every status.
 
-> **Updating from the earlier version?** The database version went from 1 to 2. On first launch the old tables are dropped and rebuilt with fresh sample data. To reset the demo data at any time, go to **Settings → Apps → EcoBite → Storage → Clear storage**.
+> **Updating from the earlier version?** The database version went from 1 to 2. On first launch the old tables are dropped and rebuilt with fresh sample data. To reset the sample data at any time, go to **Settings → Apps → EcoBite → Storage → Clear storage**.
 
 Run the unit tests with `./gradlew test`, or right-click `app/src/test` → *Run Tests*.
 
@@ -186,7 +176,7 @@ app/src/main/java/com/example/ecobite/
 app/src/test/   ValidationTest, ModelLogicTest (20 tests)
 ```
 
-## Demo script (about 5 minutes)
+## Quick walkthrough
 
 1. **Explore**: search "nasi", tap the *Bakery* chip, then filter the area to *Bangsar*. Reset the filters.
 2. **Reserve** the pastry bag. Try 20:00 to show the pickup-window error, then pick 17:30, enter a name and phone, and confirm. Note the code.
