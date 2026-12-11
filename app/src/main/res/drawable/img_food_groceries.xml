@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EcoBite food illustration: groceries. Used when a listing has no photo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M8,60 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 Z" />
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M26,100 a34,5 0 1,0 68,0 a34,5 0 1,0 -68,0 Z" />
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M40,48 C30,28 44,20 50,40 Z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M48,46 C46,22 60,18 58,44 Z" />
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M70,50 L84,24 L90,28 L78,52 Z" />
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M80,34 l5,3 M77,40 l5,3" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M86,24 C86,16 92,14 94,18 C92,20 90,22 89,26 Z" />
+    <path
+        android:fillColor="#FDD835"
+        android:pathData="M56,44 C64,30 80,32 84,40 C76,38 66,42 62,50 Z" />
+    <path
+        android:fillColor="#D7A86E"
+        android:pathData="M30,50 H90 L86,100 H34 Z" />
+    <path
+        android:fillColor="#C08A4E"
+        android:pathData="M30,50 H90 L89,58 H31 Z" />
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M35,80 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0 Z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M40,76 a3,4 0 1,0 6,0 a3,4 0 1,0 -6,0 Z" />
+    <path
+        android:strokeColor="#5D4037"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M46,69 C46,66 47,64 49,63" />
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M48,66 C52,62 56,64 55,66 C52,68 50,67 48,66 Z" />
+    <path
+        android:fillColor="#FB8C00"
+        android:pathData="M60,84 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M64.5,81 a2.5,2.5 0 1,0 5.0,0 a2.5,2.5 0 1,0 -5.0,0 Z" />
+</vector>

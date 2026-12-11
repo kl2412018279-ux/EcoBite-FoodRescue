@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">EcoBite</string>
+    <string name="app_tagline">Value Surplus Food Rescue</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_donate">List Surplus</string>
+    <string name="nav_volunteer">Rescue Ops</string>
+    <string name="nav_history">History</string>
+</resources>

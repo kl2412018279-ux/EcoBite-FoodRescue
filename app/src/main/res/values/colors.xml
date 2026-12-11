@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- EcoBite / ValueFood Palette -->
+    <color name="primary_green">#2E7D32</color>
+    <color name="primary_green_dark">#1B5E20</color>
+    <color name="primary_green_light">#E8F5E9</color>
+    <color name="primary_green_tint">#A5D6A7</color>
+    
+    <color name="accent_orange">#E65100</color>
+    <color name="accent_orange_light">#FFF3E0</color>
+    <color name="accent_amber">#FFA000</color>
+    
+    <color name="status_available">#2E7D32</color>
+    <color name="status_reserved">#0288D1</color>
+    <color name="status_reserved_light">#E1F5FE</color>
+    <color name="status_ready">#F57C00</color>
+    <color name="status_ready_light">#FFF3E0</color>
+    <color name="status_completed">#388E3C</color>
+    <color name="status_completed_light">#E8F5E9</color>
+    <color name="status_cancelled">#D32F2F</color>
+    
+    <color name="bg_light">#F8F9FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="border_light">#E0E0E0</color>
+    
+    <!-- Category Tag Colors -->
+    <color name="tag_bakery_bg">#FFF3E0</color>
+    <color name="tag_bakery_text">#E65100</color>
+    <color name="tag_meals_bg">#E8F5E9</color>
+    <color name="tag_meals_text">#2E7D32</color>
+    <color name="tag_grocery_bg">#E0F2F1</color>
+    <color name="tag_grocery_text">#00796B</color>
+    <color name="tag_halal_bg">#EDE7F6</color>
+    <color name="tag_halal_text">#512DA8</color>
+</resources>

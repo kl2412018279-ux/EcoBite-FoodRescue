@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EcoBite food illustration: bakery. Used when a listing has no photo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M8,60 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 Z" />
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M20,98 a40,5 0 1,0 80,0 a40,5 0 1,0 -80,0 Z" />
+    <path
+        android:fillColor="#6D3A12"
+        android:pathData="M24,88 C24,62 40,48 62,48 C84,48 98,62 98,88 Z" />
+    <path
+        android:fillColor="#E3A04F"
+        android:pathData="M28,86 C28,64 42,52 62,52 C82,52 94,64 94,86 Z" />
+    <path
+        android:strokeColor="#6D3A12"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M44,62 l8,10 M58,58 l8,10 M72,60 l8,10" />
+    <path
+        android:fillColor="#F2B35E"
+        android:pathData="M30,96 C26,84 36,74 46,80 C50,72 70,72 74,80 C84,74 94,84 90,96 C80,90 72,92 60,92 C48,92 40,90 30,96 Z" />
+    <path
+        android:fillColor="#FFE6B8"
+        android:pathData="M46,80 C50,72 70,72 74,80 C70,86 50,86 46,80 Z" />
+    <path
+        android:strokeColor="#D08A3A"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M52,78 C54,84 54,88 52,92 M60,76 C61,82 61,88 60,92 M68,78 C66,84 66,88 68,92" />
+    <path
+        android:strokeColor="#D08A3A"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,84 C40,88 40,92 38,95 M82,84 C80,88 80,92 82,95" />
+</vector>
